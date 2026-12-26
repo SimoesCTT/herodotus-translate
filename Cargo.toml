@@ -1,0 +1,22 @@
+[package]
+name = "herodotus-translate"
+version = "1.0.0"
+edition = "2021"
+description = "Herodotus — offline document and book translation between 102 languages, including Malay and Portuguese. Batch, glossary, whole books. Pro US$9/month."
+license = "LicenseRef-Source-Available-1.0"
+homepage = "https://simoesctt.github.io/herodotus-translate/"
+repository = "https://github.com/SimoesCTT/herodotus-translate"
+keywords = ["translation", "offline", "malay", "portuguese", "documents", "books"]
+categories = ["command-line-utilities", "text-processing"]
+
+[[bin]]
+name = "herodotus"
+path = "src/main.rs"
+
+# Zero dependencies: std only.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
