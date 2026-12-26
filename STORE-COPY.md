@@ -1,5 +1,9 @@
 # Herodotus — store copy and checkout spec
 
+## Live checkout links (wired 2026-12-26)
+- Stripe: https://buy.stripe.com/cNi28keH50dz1BnfibbbG0C
+- Payhip: https://payhip.com/b/q9cBE
+
 Browser work for the parent agent (Stripe/Payhip cannot be done from the
 build task). No upstream model branding anywhere in store copy; the model
 attribution lives only in ATTRIBUTION.md / LICENSE-MODEL.md in the repos.
