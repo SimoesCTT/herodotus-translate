@@ -57,8 +57,8 @@ const CODE_HASHES: &[(&str, &str)] = &[
 
 // Filled in once the Singapore Stripe link and Payhip listing are live
 // (see STORE-COPY.md). Until then subscription is by email.
-const STRIPE_PRO_URL: &str = "";
-const PAYHIP_URL: &str = "";
+const STRIPE_PRO_URL: &str = "https://buy.stripe.com/cNi28keH50dz1BnfibbbG0C";
+const PAYHIP_URL: &str = "https://payhip.com/b/q9cBE";
 
 /// Languages carried since the model's earlier generation (verified from
 /// the model card), plus newly added languages named on the card. The
