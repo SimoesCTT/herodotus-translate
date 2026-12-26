@@ -39,8 +39,7 @@ any supported language in full: `--to "Portuguese"`.
 | Style | — | Formal, literary, plain… |
 | Daily limit | 3 documents | None |
 
-Subscribe: email **amexsimoes@gmail.com** and you will be sent the
-checkout link and your monthly unlock code.
+**Subscribe to Herodotus Pro (US$9/month):** [Stripe checkout](https://buy.stripe.com/cNi28keH50dz1BnfibbbG0C) or [Payhip](https://payhip.com/b/q9cBE). Your monthly unlock code is emailed after payment.
 
 ```bash
 herodotus unlock YOUR-CODE
